@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Halli S. Castleberry · Software Portfolio</title>
+<meta name="description" content="Halli S. Castleberry, AI & Automation Developer and founder of SiteStyles. Software, business systems and brands. Any idea can become functional.">
+<meta name="theme-color" content="#0b0907">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap">
+<style>
+:root{
+  --bg:#0b0907;--bg2:#120f0b;--panel:#16120d;--line:#3a2e1c;--line2:#5b4826;
+  --gold:#e6c27a;--gold2:#c9993f;--gold3:#f6dfa4;--cream:#f4ead6;--muted:#b9ab90;--ink:#f8f1e3;
+  --grad:linear-gradient(180deg,#f8e2a6 0%,#e3b45b 48%,#b9812b 100%);
+  --serif:'Playfair Display',Georgia,serif;--script:'Great Vibes',cursive;--sans:'Montserrat',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1440px;margin:0 auto;padding:0 clamp(16px,2.4vw,34px)}
+.gold-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+:focus-visible{outline:3px solid var(--gold3);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:#140e05;padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:12px}
+
+/* Header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(9,7,5,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,var(--gold2) 30%,var(--gold3) 50%,var(--gold2) 70%,transparent);opacity:.7}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
+.brand{display:flex;align-items:center;gap:16px;text-decoration:none}
+.mono{font:400 50px/1 var(--script);letter-spacing:-2px;padding-right:4px}
+.brand b{display:block;font:700 clamp(19px,2vw,27px)/1.05 var(--serif)}
+.brand small{display:block;font:500 11.5px/1 var(--sans);letter-spacing:.32em;color:var(--cream);margin-top:6px}
+nav.main{display:flex;align-items:center;gap:clamp(14px,2.4vw,38px)}
+nav.main a{text-decoration:none;font:500 16px var(--sans);color:var(--cream);padding:6px 0;position:relative}
+nav.main a.on{color:var(--gold)}
+nav.main a.on::after{content:"";position:absolute;left:-6px;right:-6px;bottom:-6px;height:3px;border-radius:3px;background:var(--grad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 22px;border-radius:9px;font:600 16px var(--sans);text-decoration:none;cursor:pointer;border:1.5px solid var(--gold2);background:transparent;color:var(--cream);transition:transform .15s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(230,194,122,.18)}
+.btn.solid{background:var(--grad);color:#1c1306;border-color:#f1d18b;box-shadow:inset 0 1px 0 #fff5d0}
+.btn svg{width:20px;height:20px}
+.menu-btn{display:none}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 18% 40%,#3b2710 0%,transparent 55%),radial-gradient(ellipse at 85% 30%,#1d1408 0%,transparent 60%),#0a0806}
+.hero::before{content:"";position:absolute;left:-120px;top:-60px;width:520px;height:520px;border-radius:50%;border:14px solid transparent;border-top-color:#c9993f;border-left-color:#e6c27a55;transform:rotate(-12deg);filter:blur(1px);opacity:.55;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:minmax(200px,.7fr) 2.5fr 1fr;align-items:center;gap:clamp(18px,2.4vw,40px);min-height:300px}
+.portrait{position:relative;align-self:end;height:100%;min-height:300px;display:flex;align-items:flex-end;justify-content:center}
+.portrait img{width:100%;max-width:420px;height:300px;object-fit:cover;object-position:center top;-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent);mask-image:linear-gradient(180deg,#000 75%,transparent)}
+.portrait .monogram{width:min(100%,300px);aspect-ratio:1;margin:auto 0 26px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--gold2);background:radial-gradient(circle at 50% 35%,#2a1d0c,#0d0a06 70%);box-shadow:0 0 0 10px #ffffff05,0 0 60px #c9993f22 inset}
+.portrait .monogram span{font:400 clamp(90px,10vw,140px)/1 var(--script)}
+.eyebrow{display:flex;flex-wrap:wrap;gap:6px 22px;font:500 clamp(11px,1.05vw,15px)/1.3 var(--sans);letter-spacing:.16em;color:var(--cream);text-transform:uppercase;margin:0 0 6px;padding-top:14px}
+.eyebrow span+span::before{content:"|";margin-right:22px;color:var(--gold2)}
+.hero h1{font:800 clamp(38px,5.3vw,86px)/1 var(--serif);white-space:nowrap;margin:.08em 0 .14em;letter-spacing:-.01em}
+.hero p.lead{font:500 clamp(15px,1.45vw,21px)/1.45 var(--sans);color:var(--cream);max-width:640px;margin:0}
+.brush{display:block;width:min(240px,50%);height:12px;margin:12px 0 22px 255px;background:var(--grad);border-radius:60% 40% 50% 50%/80% 70% 30% 20%;opacity:.9;transform:rotate(-1.2deg)}
+.cta{display:flex;flex-wrap:wrap;gap:14px;padding-bottom:30px}
+.quote{font:400 clamp(28px,2.9vw,50px)/1.1 var(--script);color:var(--ink);position:relative;padding:0 10px}
+.quote .q{font:700 48px/0 var(--serif);color:var(--gold);vertical-align:-14px}
+.quote .plain{font:400 clamp(24px,2.5vw,38px)/1.1 var(--sans);color:var(--cream)}
+.quote::after{content:"";display:block;height:7px;width:70%;margin:12px 0 0 22%;background:var(--grad);border-radius:60% 40% 50% 50%/80% 70% 30% 20%}
+
+/* What I do */
+.do{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#0f0c08,#0b0907)}
+.do-grid{display:grid;grid-template-columns:auto repeat(5,1fr);align-items:center;min-height:100px}
+.do h2{font:700 clamp(28px,2.6vw,40px)/1 var(--serif);margin:0;padding-right:clamp(18px,2.2vw,36px);border-right:1px solid var(--line2)}
+.do-item{display:flex;gap:14px;align-items:flex-start;padding:18px clamp(10px,1.4vw,22px);border-right:1px solid var(--line)}
+.do-item:last-child{border-right:0}
+.do-item svg{flex:none;width:36px;height:36px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.do-item b{display:block;font:600 14.5px/1.3 var(--sans);color:var(--ink)}
+.do-item small{display:block;font:400 12.5px/1.4 var(--sans);color:var(--muted);margin-top:4px}
+
+/* Section heads */
+section.block{padding:clamp(28px,3.4vw,52px) 0}
+.head{display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-bottom:22px}
+.head h2{font:700 clamp(32px,3.2vw,46px)/1 var(--serif);margin:0 clamp(8px,4vw,90px) 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{min-height:40px;padding:0 24px;border-radius:7px;border:1.5px solid var(--gold2);background:transparent;color:var(--cream);font:500 15px var(--sans);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--grad);color:#1c1306;border-color:#f1d18b;font-weight:700}
+.search{margin-left:auto;display:flex;align-items:center;gap:10px;border:1.5px solid var(--line2);border-radius:999px;padding:0 18px;min-height:42px;min-width:min(280px,100%);background:#0e0b07}
+.search svg{width:18px;height:18px;stroke:var(--cream);fill:none;stroke-width:2}
+.search input{all:unset;flex:1;font:400 15px var(--sans);color:var(--ink)}
+.search input::placeholder{color:var(--muted)}
+
+/* Project cards */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.3vw,18px)}
+.card{position:relative;display:flex;flex-direction:column;border:1.5px solid var(--line2);border-radius:10px;overflow:hidden;background:linear-gradient(180deg,#17130d,#0f0c08);cursor:pointer;text-align:left;color:inherit;font:inherit;padding:0;transition:transform .18s,border-color .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--gold2);box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 1px #e6c27a33}
+.art{position:relative;aspect-ratio:16/8.4;overflow:hidden;background:#0c0a07}
+.art img.shot{position:absolute;top:0;right:0;width:64%;height:100%;object-fit:cover;object-position:left top}
+.art .veil{position:absolute;inset:0;background:linear-gradient(90deg,#0c0a07 0%,#0c0a07 36%,rgba(12,10,7,.55) 52%,rgba(12,10,7,0) 70%)}
+.art .mark{position:absolute;left:16px;top:50%;transform:translateY(-50%);max-width:46%;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.art .mark img{height:46px;width:auto}
+.art .mark strong{font:700 clamp(22px,2vw,30px)/1 var(--serif);color:#fff;text-shadow:0 2px 12px #000}
+.art .mark em{font:500 11.5px/1.25 var(--sans);font-style:normal;color:#eadfc8;letter-spacing:.03em}
+.art.type{display:grid;place-items:center;text-align:center}
+.art.type .mark{position:static;transform:none;max-width:none;align-items:center}
+.status{position:absolute;right:12px;bottom:10px;z-index:2;padding:4px 12px;border-radius:999px;font:700 12px/1.3 var(--sans);background:var(--grad);color:#1c1306;box-shadow:0 2px 10px #0008}
+.body{display:flex;align-items:flex-end;gap:14px;padding:12px 18px 16px;flex:1}
+.body h3{font:700 19px/1.2 var(--sans);margin:0 0 4px;color:var(--ink)}
+.body p{margin:0;font:400 13.5px/1.45 var(--sans);color:var(--muted)}
+.arrow{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--gold2);display:grid;place-items:center;margin-left:auto}
+.arrow svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2.2}
+.empty{grid-column:1/-1;color:var(--muted);padding:30px 0;text-align:center}
+
+/* Process / skills / about / contact */
+.alt{background:linear-gradient(180deg,#0f0c08,#0b0907);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.step{border:1px solid var(--line2);border-radius:10px;padding:20px;background:var(--panel)}
+.step::before{counter-increment:s;content:"0" counter(s);font:700 28px/1 var(--serif);display:block;margin-bottom:10px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.step b{display:block;font:600 16px/1.3 var(--sans);margin-bottom:6px}
+.step p{margin:0;color:var(--muted);font-size:14px}
+.note{margin:18px 0 0;padding:14px 18px;border-left:3px solid var(--gold);background:#16110a;border-radius:0 8px 8px 0;color:var(--cream)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill{border:1px solid var(--line2);border-radius:10px;padding:20px;background:var(--panel)}
+.skill h3{font:700 20px/1.2 var(--serif);margin:0 0 12px;color:var(--gold)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1px solid var(--line2);border-radius:999px;padding:4px 12px;font:500 13px var(--sans);color:var(--cream)}
+.about{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(20px,3vw,48px);align-items:start}
+.about h3{font:700 clamp(24px,2.2vw,32px)/1.15 var(--serif);margin:0 0 12px}
+.about p{color:var(--cream);margin:0 0 14px}
+.letter{position:relative;border:1px solid var(--line2);border-radius:12px;padding:clamp(20px,2.6vw,36px);background:linear-gradient(180deg,#1a140c,#120e09)}
+.letter::before{content:"";position:absolute;inset:8px;border:1px solid #e6c27a26;border-radius:8px;pointer-events:none}
+.letter .to{font:400 34px/1 var(--script);color:var(--gold);margin:0 0 10px}
+.letter p{color:#eadfc8;margin:0 0 12px}
+.letter .sign{font:400 40px/1 var(--script);color:var(--gold3);margin:16px 0 2px}
+.letter small{color:var(--muted)}
+.contact{text-align:center}
+.contact h2{font:700 clamp(32px,3.2vw,46px)/1.1 var(--serif);margin:0 0 10px}
+.contact p{color:var(--cream);margin:0 auto 22px;max-width:560px}
+.contact .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center}
+footer a{color:var(--gold);text-decoration:none}
+
+/* Project dialog */
+dialog{border:1.5px solid var(--gold2);border-radius:14px;padding:0;background:#120e09;color:var(--ink);width:min(760px,94vw);max-height:90vh;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.72)}
+dialog .shot{aspect-ratio:16/9;object-fit:cover;object-position:top;width:100%;border-bottom:1px solid var(--line2)}
+dialog .in{padding:22px 26px 26px}
+dialog h3{font:700 30px/1.1 var(--serif);margin:0 0 4px}
+dialog .pill{display:inline-block;margin:6px 0 14px;padding:4px 12px;border-radius:999px;background:var(--grad);color:#1c1306;font:700 12.5px var(--sans)}
+dialog dl{display:grid;grid-template-columns:130px 1fr;gap:8px 16px;margin:0 0 18px}
+dialog dt{color:var(--gold);font-weight:600}
+dialog dd{margin:0;color:var(--cream)}
+dialog .x{position:sticky;top:10px;float:right;margin:10px 10px 0 0;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--gold2);background:#0d0a06;color:var(--gold);font:600 20px/1 var(--sans);cursor:pointer;z-index:2}
+
+/* Responsive */
+@media (max-width:1180px){
+  .hero-grid{grid-template-columns:minmax(200px,.8fr) 2fr}
+  .quote{grid-column:2;padding:0 0 26px}
+  .quote::after{margin-left:8%}
+  .do-grid{grid-template-columns:repeat(3,1fr)}
+  .do h2{grid-column:1/-1;border:0;padding:20px 0 4px}
+  .do-item{border-right:0;border-top:1px solid var(--line)}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  .menu-btn{display:inline-flex;min-height:42px;padding:0 16px}
+  nav.main{display:none;position:absolute;top:74px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#0d0a06;border-bottom:1px solid var(--line2);padding:8px 16px 16px}
+  nav.main.open{display:flex}
+  nav.main a{padding:14px 4px;border-bottom:1px solid var(--line)}
+  nav.main a.on::after{display:none}
+  nav.main .btn{margin-top:12px}
+  .hero-grid{grid-template-columns:1fr;text-align:center;gap:0}
+  .hero h1{white-space:normal}
+  .portrait{min-height:0;order:-1;padding-top:20px}
+  .portrait img{height:260px;max-width:320px}
+  .portrait .monogram{width:200px;margin:0 auto 8px}
+  .eyebrow{justify-content:center;gap:4px 12px}
+  .eyebrow span+span::before{margin-right:12px}
+  .hero p.lead{margin:0 auto}
+  .brush{margin:12px auto 20px}
+  .cta{justify-content:center}
+  .quote{grid-column:1;padding:0 0 26px}
+  .quote::after{margin:10px auto 0}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .skills,.about{grid-template-columns:1fr}
+  .search{margin-left:0;flex:1}
+}
+@media (max-width:560px){
+  .brand small{letter-spacing:.2em}
+  .mono{font-size:40px}
+  .do-grid{grid-template-columns:1fr}
+  .grid,.steps{grid-template-columns:1fr}
+  .chips{gap:8px}
+  .chip{padding:0 14px;font-size:14px}
+  .cta .btn{flex:1 1 100%}
+  dialog dl{grid-template-columns:1fr}
+  dialog dt{margin-top:6px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home" aria-label="Halli S. Castleberry, Software Portfolio, home">
+      <span class="mono gold-text" aria-hidden="true">HC</span>
+      <span><b class="gold-text">Halli S. Castleberry</b><small>SOFTWARE PORTFOLIO</small></span>
+    </a>
+    <button class="btn menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="main" id="nav" aria-label="Main">
+      <a href="#home" class="on">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#process">Process</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a class="btn solid" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Contact Me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="portrait">
+      <img src="assets/portrait.webp" alt="Halli S. Castleberry" onerror="this.replaceWith(document.getElementById('mono-tpl').content.cloneNode(true))">
+      <template id="mono-tpl"><div class="monogram" role="img" aria-label="HC monogram"><span class="gold-text">HC</span></div></template>
+    </div>
+    <div>
+      <p class="eyebrow"><span>AI &amp; Automation Developer</span><span>Product Builder</span><span>Brand Creator</span></p>
+      <h1 class="gold-text">Halli S. Castleberry</h1>
+      <p class="lead">I build software, websites and automated business solutions that turn ideas into real, functional products.</p>
+      <span class="brush" aria-hidden="true"></span>
+      <div class="cta">
+        <a class="btn solid" href="#projects"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>View My Projects</a>
+        <a class="btn" href="assets/Halli_Castleberry_Resume.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>Download Résumé</a>
+        <a class="btn" id="linkedin" href="#contact" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm2.2 7.4V18h2.6v-7.6H6.2Zm1.3-4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM10.6 10.4V18h2.6v-4c0-1.1.3-2.1 1.6-2.1s1.4 1.2 1.4 2.2V18h2.6v-4.4c0-2.3-.5-4-3.1-4-1.3 0-2.1.7-2.5 1.3v-1.1h-2.6Z"/></svg>LinkedIn</a>
+      </div>
+    </div>
+    <p class="quote"><span style="white-space:nowrap"><span class="q">“</span>Any idea <span class="plain">can</span></span><br><span style="white-space:nowrap"><span class="plain">become</span> functional.<span class="q">”</span></span></p>
+  </div>
+</section>
+
+<section class="do" aria-labelledby="do-h">
+  <div class="wrap do-grid">
+    <h2 id="do-h" class="gold-text">What I Do</h2>
+    <div class="do-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg><span><b>Software Development</b><small>Build and deploy custom applications.</small></span></div>
+    <div class="do-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg><span><b>Business Websites</b><small>Create branded, conversion-ready websites.</small></span></div>
+    <div class="do-item"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><span><b>Automation &amp; Integrations</b><small>Connect scheduling, payments, communication and more.</small></span></div>
+    <div class="do-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span><b>Brand &amp; Product Development</b><small>Turn ideas into scalable, market-ready products.</small></span></div>
+    <div class="do-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3l1.8 5.2L17 10l-5.2 1.8L10 17l-1.8-5.2L3 10l5.2-1.8Z"/><path d="M18 3v4M16 5h4M19 15v4M17 17h4"/></svg><span><b>AI Solutions</b><small>Design AI-powered tools and workflows.</small></span></div>
+  </div>
+</section>
+
+<section class="block" id="projects" aria-labelledby="p-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="p-h" class="gold-text">My Projects</h2>
+      <div class="chips" role="group" aria-label="Filter projects">
+        <button class="chip" type="button" data-f="all" aria-pressed="true">All Projects</button>
+        <button class="chip" type="button" data-f="software" aria-pressed="false">Software Products</button>
+        <button class="chip" type="button" data-f="client" aria-pressed="false">Client Projects</button>
+        <button class="chip" type="button" data-f="brand" aria-pressed="false">Brand Development</button>
+      </div>
+      <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Search projects..." aria-label="Search projects"></label>
+    </div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="block alt" id="process" aria-labelledby="pr-h">
+  <div class="wrap">
+    <div class="head"><h2 id="pr-h" class="gold-text">Process</h2></div>
+    <div class="steps">
+      <div class="step"><b>Start with the real problem</b><p>I sit with how the business actually runs: orders, prep, scheduling, customer messages. Then I name the one thing slowing it down.</p></div>
+      <div class="step"><b>Design the system</b><p>I map every screen and button to a job someone really does, so the tools work together instead of being a pile of separate apps.</p></div>
+      <div class="step"><b>Build with AI, own the decisions</b><p>I use Claude, ChatGPT and Codex as collaborators for code and copy. I direct the design and architecture, and I review what ships.</p></div>
+      <div class="step"><b>Test, ship and support</b><p>I test real user journeys on phone and desktop, deploy through GitHub and Cloudflare, keep rollbacks ready and keep improving with client feedback.</p></div>
+    </div>
+    <p class="note"><b>My rule:</b> every tool has to work without AI. AI is optional help. Calendars, menus, orders and records never depend on a chatbot being online.</p>
+  </div>
+</section>
+
+<section class="block" id="skills" aria-labelledby="s-h">
+  <div class="wrap">
+    <div class="head"><h2 id="s-h" class="gold-text">Skills</h2></div>
+    <div class="skills">
+      <div class="skill"><h3>AI-assisted development</h3><div class="tags"><span>Claude</span><span>ChatGPT</span><span>Codex</span><span>Prompt design</span><span>Anthropic API</span><span>Human approval steps</span><span>No-AI fallbacks</span></div></div>
+      <div class="skill"><h3>Build &amp; deploy</h3><div class="tags"><span>GitHub &amp; branches</span><span>Cloudflare Workers</span><span>Cloudflare Pages</span><span>D1 database</span><span>R2 storage</span><span>Email routing</span><span>HTML, CSS, JavaScript</span></div></div>
+      <div class="skill"><h3>Product &amp; business</h3><div class="tags"><span>Requirements gathering</span><span>Workflow design</span><span>UI/UX</span><span>Passkey sign-in</span><span>Stripe payment links</span><span>QR &amp; home-screen apps</span><span>Testing &amp; troubleshooting</span><span>Teaching non-technical owners</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="about" aria-labelledby="a-h">
+  <div class="wrap about">
+    <div>
+      <div class="head" style="margin-bottom:12px"><h2 id="a-h" class="gold-text">About</h2></div>
+      <h3>Founder of SiteStyles. Building in public since September 2026.</h3>
+      <p>I’m a self-taught developer and serial entrepreneur from a small town in Alabama, now in Atlanta. I’ve always been a creator. I sing, write, draw and paint, and web design became the place where my creativity has no limits.</p>
+      <p>SiteStyles is my flagship: more than a website. It gives small businesses a digital headquarters where their menu, orders, schedule, messages and money connect. I build every tool around how real owners work, starting with my own clients’ kitchens.</p>
+      <p>I bring clear communication, persistence and a builder’s mindset. I learn fast, I test what I make and I explain technology in plain language.</p>
+    </div>
+    <article class="letter" aria-label="A personal letter to my interviewer">
+      <p class="to">Dear Interviewer,</p>
+      <p>I know you may receive many applications from talented people. I would like to share a little about who I am beyond my résumé.</p>
+      <p>I am confident in my ability to learn, build and collaborate, and I believe in the possibilities of AI. Long before this opportunity arose, I was already using AI to develop business tools, digital headquarters, operational dashboards and websites for small business owners and creators.</p>
+      <p>I invest my own time and resources into learning, testing and improving my work. I bring strong communication skills, dedication and creativity. I express myself through what I build while staying focused on shared goals and working well with others.</p>
+      <p>I took the time to create this experience, including this letter, because the opportunity matters to me. I want you to see not only my qualifications but also how I think, how I work and what I care about.</p>
+      <p>Whether this letter changes your decision or simply helps you understand who I am, if you took the time to read it, mission accomplished.</p>
+      <p>Thank you for your time and consideration. I invite you to explore my work and SiteStyles.</p>
+      <p class="sign">Halli S. Castleberry</p>
+      <small>Any idea can become functional.</small>
+    </article>
+  </div>
+</section>
+
+<section class="block contact" id="contact" aria-labelledby="c-h">
+  <div class="wrap">
+    <h2 id="c-h" class="gold-text">Let’s build something functional.</h2>
+    <p>Open to remote AI and automation roles, contract work and small-business projects.<br><a href="mailto:hello@sitestyles.net" style="color:var(--gold)">hello@sitestyles.net</a></p>
+    <div class="cta">
+      <a class="btn solid" href="mailto:hello@sitestyles.net?subject=Hello%20Halli"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email Me</a>
+      <a class="btn" href="https://sitestyles.net" target="_blank" rel="noopener">Visit SiteStyles.net</a>
+      <a class="btn" href="assets/Halli_Castleberry_Resume.pdf" download>Download Résumé</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Halli S. Castleberry · Any idea can become functional.</span>
+    <span>Founder of <a href="https://sitestyles.net" target="_blank" rel="noopener">SiteStyles.net</a></span>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-h">
+  <button class="x" type="button" aria-label="Close" data-close>×</button>
+  <div id="dlg-body"></div>
+</dialog>
+
+<script>
+// Statuses are honest: Live = public and working today. Private testing / In development = real software not open to the public yet.
+const P=[
+ {id:'sitestyles',name:'SiteStyles',tag:'Build. Manage. Grow.',cat:'software',status:'Live',shot:'sitestyles',desc:'My signature platform for building branded websites and business dashboards.',role:'Founder · product design, development and deployment',built:'JavaScript, Cloudflare Workers & static assets, D1 database, R2 storage, passkey sign-in, Stripe Payment Links, email routing',more:'Small businesses get a website plus a private headquarters (HQ) where menu, orders, prep lists, schedule, messages and money connect. Each business keeps its own records and permissions. Every tool works without AI.',link:'https://sitestyles.net',linkText:'Visit SiteStyles.net'},
+ {id:'loopcrew',name:'Loop Crew',tag:'Connect · Create · Collaborate',logo:'loop-mark.svg',cat:'software',status:'Private testing',shot:'loopcrew',desc:'A community platform for creators, teams and interest-based groups.',role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, D1, email sign-in codes',more:'Profiles for people and brands, posts, stories and a creative editor. Invite-only while it is tested.'},
+ {id:'waveryx',name:'Waveryx',tag:'Music · Production · Distribution',logo:'waveryx-a.svg',cat:'software',status:'In testing',shot:'waveryx',desc:'A music production platform for independent artists.',role:'Founder · product design and development',built:'JavaScript, Web Audio in the browser',more:'A browser recording studio: drop a beat, record vocal takes, mix and export. Recordings stay on the artist’s device during testing.'},
+ {id:'familyhood',name:'Familyhood',tag:'Family · Organization · Support',cat:'software',status:'In development',shot:'familyhood',desc:'A private platform that helps families stay connected, organized and supported.',role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, private media storage',more:'An invitation-only family space: family feed, profiles, scrapbook, shared calendar and family chats. Never public.'},
+ {id:'marys',name:'Mary’s Kitchen',tag:'Comfort Food & More',logo:'marys-kitchen.webp',cat:'client',status:'Client project',shot:'marys-kitchen',desc:'Branded website and online ordering for a food business.',role:'Designer & developer · website, ordering and Kitchen HQ',built:'SiteStyles platform: menu manager, build-a-plate ordering, pickup windows, order board, prep list, QR code',more:'Customers build their plates and pick a pickup time. The owner edits her menu and prices from her phone, publishes changes and runs orders from her own Kitchen HQ.'},
+ {id:'akeemo',name:'Akeemo Cleaning',tag:'Residential · Commercial · Reliable',cat:'client',status:'Client project',type:'linear-gradient(135deg,#1f3f67,#0f1d33 60%,#2b5a8d)',desc:'Professional cleaning service website with booking and customer management.',role:'Designer & developer',built:'SiteStyles platform',more:'A service-business website designed around booking requests and customer follow-up.'},
+ {id:'hscsig',name:'HSC Signatures',tag:'Wearable art · Originals',cat:'brand',status:'Brand development',type:'linear-gradient(135deg,#3a0f18,#17070b 60%,#5b1a28)',script:true,desc:'My original art and apparel brand, including design and e-commerce setup.',role:'Founder · creative direction and art',built:'Brand identity, apparel design, storefront',more:'Original artwork turned into wearable pieces. The art comes first.'},
+ {id:'nbse',name:'NBSE Central',tag:'Multi-brand hub',cat:'brand',status:'Brand development',type:'linear-gradient(135deg,#2a2214,#0e0b07 60%,#4a3a1c)',desc:'A multi-brand hub for business, media and digital products.',role:'Founder · brand strategy',built:'Brand identity and planning',more:'A home base that ties my brands, media and digital products together.'},
+ {id:'scheduleq',name:'Schedule Q',tag:'Plan · Schedule · Prepare',logo:'scheduleup-a.svg',cat:'software',status:'In development',shot:'scheduleq',desc:'One shared calendar for every SiteStyles app, with photos on the days that matter.',role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, D1',more:'Month, week and day views, event types, photos on date squares and invitations. Kitchens pick which menu goes live each cooking day. Domain: scheduleq.day.'},
+ {id:'h2h',name:'Heart to Heart',tag:'A Love to Remember',logo:'hearttoheart.svg',cat:'software',status:'Private testing',shot:'hearttoheart',desc:'A private space for couples, near or long-distance, to stay close.',role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers',more:'Signals and check-ins, a private feed, shared plans and a shared calendar, for two people only. Invite-only.'},
+ {id:'bigglat',name:'Big Glat BBQ & Catering',tag:'Slow Smoke. Big Flavor. Family Made.',cat:'client',status:'Client project',shot:'bigglat',desc:'Barbecue and catering website with a private kitchen headquarters.',role:'Designer & developer · storefront and Kitchen HQ',built:'SiteStyles platform: menu publishing, catering inquiries, weekend meat-drop pre-orders (opening when approved)',more:'A food-first storefront that tells a real family story, plus a private HQ for menus, catering and pickups. Online ordering stays closed until the business is ready.'},
+ {id:'tapin',name:'Tap In',tag:'Talk business, in one place',logo:'tapin-a.svg',cat:'software',status:'In development',shot:'tapin',desc:'Messaging for businesses and the people they work with.',role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, D1',more:'Chats, contacts and notes, scoped to each workspace so private conversations stay private.'},
+ {id:'workflow',name:'Workflow',tag:'Projects, approvals, versions',logo:'workflow-a.svg',cat:'software',status:'Private testing',shot:'workflow',desc:'Private projects you share, review and approve with your team.',role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, R2 storage',more:'Share music, photos, video and designs. Leave timed notes on each version and approve the final one.'},
+ {id:'missy',name:'Missy AI',tag:'Your business assistant',logo:'missy-gold.webp',cat:'software',status:'In development',shot:'kitchenhq',desc:'An assistant that helps inside each HQ, and you approve every change.',role:'Founder · assistant design and integration',built:'Anthropic API (server-side), scoped tools, approval steps, no-AI fallback',more:'Missy helps plan menus, prices, grocery lists and schedules. She proposes changes and the owner approves them. When AI is offline, every tool still works by hand.'}
+];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const grid=document.getElementById('grid');let f='all';
+function art(p,big){
+  if(p.shot)return '<div class="art"><img class="shot" src="assets/'+p.shot+'.webp" alt="" loading="lazy"><div class="veil"></div><div class="mark">'+(p.logo?'<img src="assets/logos/'+p.logo+'" alt="">':'')+'<strong>'+esc(p.name)+'</strong><em>'+esc(p.tag)+'</em></div>'+(big?'':'<span class="status">'+esc(p.status)+'</span>')+'</div>';
+  return '<div class="art type" style="background:'+p.type+'"><div class="mark"><strong style="'+(p.script?'font:400 44px/1 var(--script);':'')+'">'+esc(p.name)+'</strong><em>'+esc(p.tag)+'</em></div>'+(big?'':'<span class="status">'+esc(p.status)+'</span>')+'</div>';
+}
+function draw(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const list=P.filter(p=>(f==='all'||p.cat===f)&&(!q||(p.name+' '+p.desc+' '+p.tag+' '+p.more).toLowerCase().includes(q)));
+  grid.innerHTML=list.map(p=>'<button class="card" type="button" data-id="'+p.id+'" aria-label="'+esc(p.name)+': '+esc(p.status)+'. Open details">'+art(p)+'<div class="body"><div><h3>'+esc(p.name)+'</h3><p>'+esc(p.desc)+'</p></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></button>').join('')||'<p class="empty">No projects match that search.</p>';
+}
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{f=b.dataset.f;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',String(c===b)));draw();});
+document.getElementById('q').oninput=draw;
+const dlg=document.getElementById('dlg');
+grid.onclick=e=>{
+  const c=e.target.closest('.card');if(!c)return;const p=P.find(x=>x.id===c.dataset.id);
+  document.getElementById('dlg-body').innerHTML=(p.shot?'<img class="shot" src="assets/'+p.shot+'.webp" alt="'+esc(p.name)+' screenshot">':art(p,true))+'<div class="in"><h3 id="dlg-h" class="gold-text">'+esc(p.name)+'</h3><span class="pill">'+esc(p.status)+'</span><p style="color:var(--cream);margin:0 0 16px">'+esc(p.more)+'</p><dl><dt>My role</dt><dd>'+esc(p.role)+'</dd><dt>Built with</dt><dd>'+esc(p.built)+'</dd></dl>'+(p.link?'<a class="btn solid" href="'+p.link+'" target="_blank" rel="noopener">'+esc(p.linkText)+'</a>':'')+'</div>';
+  dlg.showModal();
+};
+dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('[data-close]'))dlg.close();});
+const nav=document.getElementById('nav'),mb=document.querySelector('.menu-btn');
+mb.onclick=()=>mb.setAttribute('aria-expanded',String(nav.classList.toggle('open')));
+nav.onclick=e=>{if(e.target.closest('a')){nav.classList.remove('open');mb.setAttribute('aria-expanded','false');}};
+const links=[...nav.querySelectorAll('a:not(.btn)')];
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id));}),{rootMargin:'-45% 0px -50% 0px'});
+['home','projects','process','skills','about'].forEach(id=>io.observe(document.getElementById(id)));
+document.getElementById('yr').textContent=new Date().getFullYear();
+draw();
+</script>
+</body>
+</html>
