@@ -6,6 +6,7 @@
 <title>Halli S. Castleberry · Software Portfolio</title>
 <meta name="description" content="Halli S. Castleberry, AI & Automation Developer and founder of SiteStyles. Software, business systems and brands. Any idea can become functional.">
 <meta name="theme-color" content="#0b0907">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap">
 <style>
@@ -149,6 +150,15 @@ dialog dt{color:var(--gold);font-weight:600}
 dialog dd{margin:0;color:var(--cream)}
 dialog .x{position:sticky;top:10px;float:right;margin:10px 10px 0 0;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--gold2);background:#0d0a06;color:var(--gold);font:600 20px/1 var(--sans);cursor:pointer;z-index:2}
 
+dialog .dtag{margin:0 0 4px;color:var(--gold3);font:500 15px var(--sans)}
+dialog h4{font:700 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:18px 0 8px}
+dialog .in>p{color:var(--cream);margin:0}
+dialog ul{margin:0;padding-left:20px;color:var(--cream)}dialog li{margin:5px 0}
+dialog dl{margin-top:18px}
+.cons{display:flex;flex-wrap:wrap;gap:8px}.con{min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid var(--gold2);background:#1a140b;color:var(--gold3);font:600 13.5px var(--sans);cursor:pointer}
+.demo-note{color:var(--muted);font-size:14px;align-self:center}
+.demo-chip{flex:none;align-self:flex-end;margin-left:auto;padding:3px 10px;border-radius:999px;border:1px solid var(--gold2);color:var(--gold3);font:600 11.5px var(--sans)}
+.demo-chip+.arrow{margin-left:8px}
 /* Responsive */
 @media (max-width:1180px){
   .hero-grid{grid-template-columns:minmax(200px,.8fr) 2fr}
@@ -342,20 +352,146 @@ dialog .x{position:sticky;top:10px;float:right;margin:10px 10px 0 0;width:40px;h
 <script>
 // Statuses are honest: Live = public and working today. Private testing / In development = real software not open to the public yet.
 const P=[
- {id:'sitestyles',name:'SiteStyles',tag:'Build. Manage. Grow.',cat:'software',status:'Live',shot:'sitestyles',desc:'My signature platform for building branded websites and business dashboards.',role:'Founder · product design, development and deployment',built:'JavaScript, Cloudflare Workers & static assets, D1 database, R2 storage, passkey sign-in, Stripe Payment Links, email routing',more:'Small businesses get a website plus a private headquarters (HQ) where menu, orders, prep lists, schedule, messages and money connect. Each business keeps its own records and permissions. Every tool works without AI.',link:'https://sitestyles.net',linkText:'Visit SiteStyles.net'},
- {id:'loopcrew',name:'Loop Crew',tag:'Connect · Create · Collaborate',logo:'loop-mark.svg',cat:'software',status:'Private testing',shot:'loopcrew',desc:'A community platform for creators, teams and interest-based groups.',role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, D1, email sign-in codes',more:'Profiles for people and brands, posts, stories and a creative editor. Invite-only while it is tested.'},
- {id:'waveryx',name:'Waveryx',tag:'Music · Production · Distribution',logo:'waveryx-a.svg',cat:'software',status:'In testing',shot:'waveryx',desc:'A music production platform for independent artists.',role:'Founder · product design and development',built:'JavaScript, Web Audio in the browser',more:'A browser recording studio: drop a beat, record vocal takes, mix and export. Recordings stay on the artist’s device during testing.'},
- {id:'familyhood',name:'Familyhood',tag:'Family · Organization · Support',cat:'software',status:'In development',shot:'familyhood',desc:'A private platform that helps families stay connected, organized and supported.',role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, private media storage',more:'An invitation-only family space: family feed, profiles, scrapbook, shared calendar and family chats. Never public.'},
- {id:'marys',name:'Mary’s Kitchen',tag:'Comfort Food & More',logo:'marys-kitchen.webp',cat:'client',status:'Client project',shot:'marys-kitchen',desc:'Branded website and online ordering for a food business.',role:'Designer & developer · website, ordering and Kitchen HQ',built:'SiteStyles platform: menu manager, build-a-plate ordering, pickup windows, order board, prep list, QR code',more:'Customers build their plates and pick a pickup time. The owner edits her menu and prices from her phone, publishes changes and runs orders from her own Kitchen HQ.'},
- {id:'akeemo',name:'Akeemo Cleaning',tag:'Residential · Commercial · Reliable',cat:'client',status:'Client project',type:'linear-gradient(135deg,#1f3f67,#0f1d33 60%,#2b5a8d)',desc:'Professional cleaning service website with booking and customer management.',role:'Designer & developer',built:'SiteStyles platform',more:'A service-business website designed around booking requests and customer follow-up.'},
- {id:'hscsig',name:'HSC Signatures',tag:'Wearable art · Originals',cat:'brand',status:'Brand development',type:'linear-gradient(135deg,#3a0f18,#17070b 60%,#5b1a28)',script:true,desc:'My original art and apparel brand, including design and e-commerce setup.',role:'Founder · creative direction and art',built:'Brand identity, apparel design, storefront',more:'Original artwork turned into wearable pieces. The art comes first.'},
- {id:'nbse',name:'NBSE Central',tag:'Multi-brand hub',cat:'brand',status:'Brand development',type:'linear-gradient(135deg,#2a2214,#0e0b07 60%,#4a3a1c)',desc:'A multi-brand hub for business, media and digital products.',role:'Founder · brand strategy',built:'Brand identity and planning',more:'A home base that ties my brands, media and digital products together.'},
- {id:'scheduleq',name:'Schedule Q',tag:'Plan · Schedule · Prepare',logo:'scheduleup-a.svg',cat:'software',status:'In development',shot:'scheduleq',desc:'One shared calendar for every SiteStyles app, with photos on the days that matter.',role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, D1',more:'Month, week and day views, event types, photos on date squares and invitations. Kitchens pick which menu goes live each cooking day. Domain: scheduleq.day.'},
- {id:'h2h',name:'Heart to Heart',tag:'A Love to Remember',logo:'hearttoheart.svg',cat:'software',status:'Private testing',shot:'hearttoheart',desc:'A private space for couples, near or long-distance, to stay close.',role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers',more:'Signals and check-ins, a private feed, shared plans and a shared calendar, for two people only. Invite-only.'},
- {id:'bigglat',name:'Big Glat BBQ & Catering',tag:'Slow Smoke. Big Flavor. Family Made.',cat:'client',status:'Client project',shot:'bigglat',desc:'Barbecue and catering website with a private kitchen headquarters.',role:'Designer & developer · storefront and Kitchen HQ',built:'SiteStyles platform: menu publishing, catering inquiries, weekend meat-drop pre-orders (opening when approved)',more:'A food-first storefront that tells a real family story, plus a private HQ for menus, catering and pickups. Online ordering stays closed until the business is ready.'},
- {id:'tapin',name:'Tap In',tag:'Talk business, in one place',logo:'tapin-a.svg',cat:'software',status:'In development',shot:'tapin',desc:'Messaging for businesses and the people they work with.',role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, D1',more:'Chats, contacts and notes, scoped to each workspace so private conversations stay private.'},
- {id:'workflow',name:'Workflow',tag:'Projects, approvals, versions',logo:'workflow-a.svg',cat:'software',status:'Private testing',shot:'workflow',desc:'Private projects you share, review and approve with your team.',role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, R2 storage',more:'Share music, photos, video and designs. Leave timed notes on each version and approve the final one.'},
- {id:'missy',name:'Missy AI',tag:'Your business assistant',logo:'missy-gold.webp',cat:'software',status:'In development',shot:'kitchenhq',desc:'An assistant that helps inside each HQ, and you approve every change.',role:'Founder · assistant design and integration',built:'Anthropic API (server-side), scoped tools, approval steps, no-AI fallback',more:'Missy helps plan menus, prices, grocery lists and schedules. She proposes changes and the owner approves them. When AI is offline, every tool still works by hand.'}
+ {id:'sitestyles',name:'SiteStyles',tag:'Not just a site. Not just a style.',cat:'software',status:'Live · Building in public',shot:'sitestyles',
+  hook:'The mall of all my brands: websites plus a private business Headquarters where every tool connects.',
+  problem:'Small business owners juggle a website builder, a booking app, a payment app, a spreadsheet and their phone’s notes, and none of it talks to each other. Most of them don’t write code, so a beautiful template still leaves them stuck.',
+  solution:'SiteStyles gives each business a branded website and a private Headquarters (HQ) where the menu, orders, schedule, messages, money and AI help all live together and update each other. You choose a foundation (Kitchen, Bookings, Workflow, Communities), and the tools that business needs come with it.',
+  features:['Website templates, custom “Brand World” sites and fast Hustle Sites for people selling on the spot','A private HQ per business with its own sign-in (passkeys), records and permissions','Foundations that bundle the right tools, plus a Hookup Shop for add-ons and HQ themes','Real payments through Stripe, QR codes and home-screen app install','Every tool works without AI; Missy AI is optional help on top'],
+  connects:['kitchen','scheduleq','timetogo','tapin','workflow','missy'],demo:{url:'https://sitestyles.net/try.html',label:'Try the live demo'},link:{url:'https://sitestyles.net',label:'Visit SiteStyles.net'},
+  role:'Founder · product vision, design, development, deployment and support',built:'JavaScript, Cloudflare Workers, D1 database, R2 storage, passkey sign-in, Stripe, email routing'},
+ {id:'scheduleq',name:'Schedule Q',tag:'Your ultimate all-around scheduler',logo:'scheduleup-a.svg',cat:'software',status:'Private beta',shot:'scheduleq',
+  hook:'One scheduler for your whole life and business: appointments, content, routines and family, with photos on the days that matter.',
+  problem:'People keep one calendar for work, another for the kids, a sticky note for content ideas and a separate app to schedule posts. Nothing is in one place, so things get missed and every app needs its own setup.',
+  solution:'Schedule Q is the one scheduler built into every SiteStyles product. Plan your day, your bookings, your posts and your routines in one place, then hand each event to Time to Go so you actually arrive on time.',
+  features:['Month, week and day views with event types for appointments, bookings, work projects, routines and content','Put a photo right on a date square so your calendar becomes a visual memory board','Kitchens choose which saved menu goes live each cooking day, automatically','Content planning: pick an idea with Post Roulette and schedule it','Hands events to Time to Go for leave-by times and on-time reminders','The same scheduler inside the Kitchen HQ, Familyhood and Heart to Heart, so there are no duplicate calendars'],
+  connects:['timetogo','kitchen','postroulette','familyhood','h2h'],demo:null,domain:'scheduleq.day',
+  role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, D1, R2 photo storage'},
+ {id:'timetogo',name:'Time to Go',tag:'Get there on time',logo:'timetogo-a.svg',cat:'software',status:'In development',shot:null,type:'radial-gradient(circle at 70% 40%,#1f6f5c,#0b1f1a 55%,#071310)',
+  hook:'Schedule Q tells you where to be. Time to Go makes sure you leave in time to get there.',
+  problem:'A calendar reminds you that something is happening, not when you need to start getting ready or walk out the door. Traffic, a wreck on I-85, a school drop-off on the way: that’s how people end up late even with everything “scheduled.”',
+  solution:'Time to Go pulls your event, place and time straight from Schedule Q, works out your get-ready time and leave-by time from the real route, and walks you out the door with reminders that get more urgent as departure gets close.',
+  features:['Leave-by time from live route and traffic, including extra stops like a pickup on the way','Get-ready, heads-up and final “Time to go” alerts you can set the way you like','Works for time, not just driving: a barber gets a heads-up before the 2 o’clock cut','Asks the day before to confirm appointments; synced items show a link icon','Location only with consent, kept to a minimum, never covert tracking'],
+  connects:['scheduleq','familyhood','h2h'],demo:null,
+  role:'Founder · product design',built:'Designed to run inside Schedule Q; mobile app planned for reliable background alerts'},
+ {id:'kitchen',name:'SiteStyles Kitchen',tag:'Run your food business from your phone',cat:'software',status:'Live · First clients',shot:'kitchen',
+  hook:'A complete kitchen operating system for home cooks and caterers: menu, orders, prep and money, in one HQ.',
+  problem:'Home cooks and caterers take orders in DMs, track plates on paper, guess how much to cook and never know what they actually made after groceries. Big platforms charge fees and don’t fit plate-day businesses.',
+  solution:'SiteStyles Kitchen turns a phone into a kitchen command center. The owner edits the menu, customers build their plates and pick a pickup time, orders land on a live board, the prep list counts itself, and Money shows what was kept. It is one universal system for every kitchen, not a one-off build.',
+  features:['Menu manager with photos, prices, sides and drinks, then publish when ready','Build-a-plate ordering with pickup windows on the business’s own site and QR code','Today’s Orders board: prepare, mark ready and contact customers','Prep list counted automatically from real orders, plus grocery lists','Money: made, spent and kept, with manual entries for cash and DM orders','Schedule Q picks which menu goes live each cooking day; Tap In for messages; Missy for menu and pricing ideas'],
+  connects:['marys','bigglat','scheduleq','tapin','missy'],demo:null,
+  role:'Founder · product design and development, onboarding the first clients',built:'SiteStyles platform: JavaScript, Cloudflare Workers, D1, R2'},
+ {id:'waveryx',name:'Waveryx',tag:'The future of your sound',logo:'waveryx-a.svg',cat:'software',status:'Open demo',shot:'waveryx',
+  hook:'A recording studio in the browser: drop a beat, record your takes, mix and export.',
+  problem:'Independent artists either pay for studio time or learn heavy software like FL Studio or Pro Tools just to lay down a verse. Many never get their ideas recorded at all.',
+  solution:'Waveryx is a focused vocal studio that opens in a browser. Drop in a beat, record takes with count-in and punch-in, fix timing, mix and export files that open in the pro tools when you’re ready.',
+  features:['Drop a beat (WAV, MP3, M4A, AIFF, FLAC) and record over it','Count-in, loop/punch-in, snap to beat, lyrics and multiple vocal tracks','Beat Lab and Mix & Master','Exports ready for FL Studio, Pro Tools or a universal format','Recordings stay on the artist’s own device during testing'],
+  connects:['studio','workflow'],demo:{url:'https://sitestyles.net/waveryx',label:'Open the Waveryx demo'},
+  role:'Founder · product design and development',built:'JavaScript, Web Audio API, in-browser recording'},
+ {id:'workflow',name:'Workflow',tag:'Projects, proof and approvals',logo:'workflow-a.svg',cat:'software',status:'Private beta',shot:'workflow',
+  hook:'Private projects where your team shares the real files, reviews every version and approves the final.',
+  problem:'Creative and business projects live in scattered texts, emails and Drive links. Feedback gets lost, nobody knows which version is final, and “done” has no proof behind it.',
+  solution:'Workflow gives each project one home: the plan, the people, every file version and the conversation about it. Collaborators leave notes on a specific version, and the owner approves the final, so the history is never in question.',
+  features:['Start a project for music, photos, video, design or anything else and invite collaborators','Upload versions and leave notes on each one (v1, v2, v3…)','Project chat, plan and status in one place','Approve the final version with a clear record of who did what','Opens Workflow Studio for music projects'],
+  connects:['studio','waveryx','tapin'],demo:null,
+  role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, D1, R2 file storage'},
+ {id:'studio',name:'Workflow Studio',tag:'Make music together, from anywhere',logo:'workflow-a.svg',cat:'software',status:'Private beta',shot:'studio',
+  hook:'Workflow’s music flow: a shared studio session where collaborators record, review and finish songs and albums together.',
+  problem:'Artists, producers and engineers rarely work at the same time or in the same place. Takes get texted back and forth, versions overwrite each other and nobody can tell which mix is current.',
+  solution:'Workflow Studio puts a shared studio session inside a Workflow project. Everyone records into the same session, the project keeps every take and version, and when the song is ready you build the album and export it for release.',
+  features:['Shared studio sessions saved to the project, with protection against overwriting a collaborator’s work','Beat options and starter patterns to get moving fast','Album Studio: put songs in order and finish the album','Mastering targets for streaming loudness, and clean-edit spots','Export for FL Studio, Pro Tools or a universal ZIP'],
+  connects:['workflow','waveryx'],demo:null,
+  role:'Founder · product design and development',built:'JavaScript, Web Audio, Cloudflare Workers, R2'},
+ {id:'tapin',name:'Tap In',tag:'Talk business, in one place',logo:'tapin-a.svg',cat:'software',status:'In development',shot:'tapin',
+  hook:'Messaging and calling between SiteStyles businesses and their people, without trading phone numbers.',
+  problem:'Business owners run customers, staff and family through their personal texts and DMs. Private numbers get shared, conversations get buried and nothing is tied to the business.',
+  solution:'Tap In is the messenger built into every HQ. Chats, contacts and calls stay with the business, private conversations stay private, and a Confidential Lock makes a chat end-to-end encrypted when it matters.',
+  features:['Chats, contacts and a phone book between SiteStyles accounts, no phone numbers needed','Voice and video calling where supported','Confidential Lock for end-to-end encrypted chats and calls','Workspace permissions: family chats and couples stay private','Missy Stickies for quick notes'],
+  connects:['sitestyles','kitchen','workflow','h2h'],demo:null,
+  role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, D1'},
+ {id:'missy',name:'Missy AI',tag:'Your business brain',logo:'missy-gold.webp',cat:'software',status:'In development',shot:'kitchenhq',
+  hook:'An AI assistant inside each HQ that plans, prices and organizes, and the owner approves every change.',
+  problem:'AI tools can be impressive but risky for a small business: they guess, they act on their own and they cost money with every question.',
+  solution:'Missy works inside each owner’s own HQ with only the tools and records that business allows. She proposes menus, prices, grocery lists and schedules, and nothing changes until the owner approves it. When AI is offline, every tool still works by hand.',
+  features:['Scoped to one business: no access to anyone else’s data','Suggests; the owner approves every change','Kitchen help: menu ideas, pricing and grocery lists','Planning help that feeds Schedule Q','Server-side AI with cost awareness and no-AI fallbacks'],
+  connects:['kitchen','scheduleq','sitestyles'],demo:null,
+  role:'Founder · assistant design, prompts and integration',built:'Anthropic API (server-side), scoped tools, human approval steps'},
+ {id:'postroulette',name:'Post Roulette',tag:'Spin your camera roll into content',cat:'software',status:'In development',shot:null,type:'radial-gradient(circle at 30% 40%,#7a1027,#1a060b 60%,#0b0304)',
+  hook:'A roulette wheel spins through your own camera roll, lands on a forgotten photo and turns it into a post.',
+  problem:'Creators and business owners have thousands of photos and videos they never post because they can’t decide what to share or don’t have time to edit.',
+  solution:'Post Roulette spins your camera roll like a casino wheel, lands on something you forgot you had and gives you a caption or content idea. Then you edit it and schedule it with Schedule Q.',
+  features:['Roulette spin through your whole camera roll or only the photos you choose','Quick caption and content ideas for whatever it lands on','A creative editor shared across Loop Crew, Familyhood and Heart to Heart','Schedule the finished post in Schedule Q'],
+  connects:['scheduleq','loopcrew'],demo:null,
+  role:'Founder · product design',built:'JavaScript; shared editor component'},
+ {id:'loopcrew',name:'Loop Crew',tag:'Shop. Create. Learn. Connect.',logo:'loop-mark.svg',cat:'software',status:'Invite-only testing',shot:'loopcrew',
+  hook:'A free social community where businesses come first, built to grow an audience for SiteStyles.',
+  problem:'Small businesses and creators get buried on the big platforms unless they pay for ads, and personal and business life are tangled together.',
+  solution:'Loop Crew is a community where business is the main focus, not an afterthought. People share, shop and learn. Business profiles earn trust badges, link straight to their SiteStyles site and get a door to the tools behind it.',
+  features:['Personal and business profiles under one login','Stories, posts, reels and “looping” (resharing)','Top 10 Crew: a public “I rock with these people” stamp, approved by both sides','Loop Rooms (live audio) and Go Live','Earned business badges; business links go straight to ordering or booking'],
+  connects:['sitestyles','postroulette','tapin'],demo:{url:'https://sitestyles.net/loopcrew',label:'See the Loop Crew sign-in'},
+  role:'Founder · product design and development',built:'JavaScript, Cloudflare Workers, D1, email sign-in codes'},
+ {id:'h2h',name:'Heart to Heart',tag:'A Love to Remember',logo:'hearttoheart.svg',cat:'software',status:'Invite-only testing',shot:'hearttoheart',
+  hook:'A private app for two people: a couple’s own feed, signals and plans, built on emotional intelligence.',
+  problem:'Couples, especially long-distance ones, try to stay close through apps built for crowds. Feelings get lost in group feeds, arguments happen over text and some things are hard to say at all.',
+  solution:'Heart to Heart is a world for exactly two people. Their own diary feed, Signals for when words are hard, shared plans and goals. The app makes communicating easy, so choosing to use it is choosing each other.',
+  features:['Our Diary: a private feed only your partner sees','Signals and Signal Back: nudges for “I need you”, “I appreciate you” and hard moments','Sparks, letters, mood and check-ins','Shared calendar with Schedule Q and date plans with Time to Go','Money Pot for shared goals, and a closure flow instead of silence'],
+  connects:['scheduleq','timetogo','tapin'],demo:null,
+  role:'Founder · product vision, design and development',built:'JavaScript, Cloudflare Workers, encrypted messaging planned'},
+ {id:'familyhood',name:'Familyhood',tag:'Family · Legacy · Together',cat:'software',status:'In development',shot:'familyhood',
+  hook:'A private, invitation-only home for a family: feed, scrapbook, calendar and chats, never public.',
+  problem:'Families spread across cities and group texts lose photos, miss birthdays and can’t plan reunions in one place, and public social media isn’t where family memories belong.',
+  solution:'Familyhood gives one family a private space: a family feed, profiles for every member, a scrapbook and timeline, shared events in Schedule Q, family chats and votes on things like where to meet next.',
+  features:['Invitation-only: each person signs in as themselves; no access to other families','Family feed, stories, profiles and a family spotlight honoring elders','Scrapbook, timeline and photo books','Shared events through Schedule Q, with Time to Go for getting there','Family group chats, sub-chats and voting'],
+  connects:['scheduleq','timetogo','tapin'],demo:null,
+  role:'Founder · product design and development',built:'Node.js, SQLite, push notifications, installable web app'},
+ {id:'vault',name:'The Vault',tag:'Your important documents, protected',cat:'software',status:'In design',shot:null,type:'radial-gradient(circle at 50% 35%,#3a3a44,#121217 60%,#060608)',
+  hook:'A secure place for the documents your family would need, reachable when you’re away, with a plan for what happens after you’re gone.',
+  problem:'Birth certificates, insurance, passwords and wishes end up in a drawer, a phone and someone’s memory. In an emergency, or after a death, the people who need them can’t find them.',
+  solution:'The Vault keeps important documents behind real security, available to you anywhere, with an owner-controlled legacy plan: keep it private forever or name who receives access.',
+  features:['Real unlock (passkey or PIN) and auto-lock when the app closes','Important documents available when you’re away from home','Legacy handoff to a named person, verified properly, never by guessable answers alone','Security design (threat model, encryption, recovery) comes before any real documents are stored'],
+  connects:['diary'],demo:null,
+  role:'Founder · product design',built:'In design: security architecture first'},
+ {id:'diary',name:'The Diary',tag:'A private place to pour it out',cat:'software',status:'In design',shot:null,type:'radial-gradient(circle at 50% 35%,#6b2340,#1c0912 60%,#0b0307)',
+  hook:'A comforting private journal that truly locks, built on the same security as The Vault.',
+  problem:'People need somewhere to be fully honest, but notes apps and paper diaries don’t feel safe or special.',
+  solution:'The Diary is a beautiful, private journal. The lock is real: chains and locks open only after a true passkey or PIN unlock, and it locks itself again when you leave.',
+  features:['Premium, comforting design that feels personal','Real passkey or PIN unlock, auto-lock when closed','Optional encrypted backup and legacy choices shared with The Vault','Private entries are never sent to AI'],
+  connects:['vault'],demo:null,
+  role:'Founder · product design',built:'In design: shares The Vault’s security flow'},
+ {id:'marys',name:'Mary’s Kitchen',tag:'Comfort Food & More',logo:'marys-kitchen.webp',cat:'client',status:'Client · Live',shot:'marys-kitchen',
+  hook:'My founding client: a viral home cook now taking plate orders and running her kitchen on SiteStyles.',
+  problem:'Mary cooks comfort-food plates and went viral with a food reviewer, but orders came through DMs and she had no professional photos, website or way to track plates.',
+  solution:'I built her a branded site from the content she already had, with build-a-plate ordering and pickup times, plus her own private Kitchen HQ running on SiteStyles Kitchen.',
+  features:['Branded website built from her existing photos and clips','Build-a-plate ordering with pickup windows and a QR code','Her own Kitchen HQ: menu, orders, prep and money','She publishes her own menu changes from her phone'],
+  connects:['kitchen','scheduleq'],demo:null,
+  role:'Designer & developer · website, ordering and onboarding',built:'SiteStyles Kitchen'},
+ {id:'bigglat',name:'Big Glat BBQ & Catering',tag:'Slow Smoke. Big Flavor. Family Made.',cat:'client',status:'Client · Site live',shot:'bigglat',
+  hook:'A food-first barbecue brand built on a real family legacy, with a private kitchen HQ behind it.',
+  problem:'A pitmaster with a family name worth honoring needed a brand that sells barbecue and tells the real story, plus a way to run meat drops and catering.',
+  solution:'I built a storefront that puts the food and Uncle Bill up front and honors Gladdean, the family matriarch the name comes from, plus a private HQ on SiteStyles Kitchen.',
+  features:['Food-first design with featured meats and family meat packs','Meet the Pitmaster and the real family legacy','Weekend meat-drop pre-orders and catering inquiries (opening when the business is ready)','Private Kitchen HQ on the same universal kitchen system'],
+  connects:['kitchen'],demo:{url:'https://bigglatbbq.com',label:'Visit bigglatbbq.com'},
+  role:'Designer & developer · brand site and Kitchen HQ',built:'SiteStyles platform'},
+ {id:'akeemo',name:'Akeemo Cleaning',tag:'A higher standard of clean.',logo:'akeemo.webp',cat:'client',status:'Client project',shot:'akeemo',
+  hook:'A cinematic brand site for a commercial cleaning company, built from their real job footage.',
+  problem:'A newly insured commercial cleaning company had a website full of fake-looking AI photos that didn’t show the quality of their work.',
+  solution:'I rebuilt their brand around real footage of the owners at a commercial job in their uniforms, with a motion-led site that sells trust to building managers.',
+  features:['Cinematic video hero from their real job footage','Commercial, retail and office service sections','Brand system: logo, type and colors','Built to take requests for quotes'],
+  connects:['sitestyles'],demo:null,
+  role:'Designer & developer',built:'SiteStyles custom build'},
+ {id:'hscsig',name:'HSC Signatures',tag:'You’re wearing my signature',cat:'brand',status:'Brand · In development',shot:null,type:'linear-gradient(135deg,#3a0f18,#17070b 60%,#5b1a28)',script:true,
+  hook:'My original paintings turned into wearable art, with my signature on every piece.',
+  problem:'Most graphic apparel is generic or AI-made. People who love art rarely get to wear something original.',
+  solution:'HSC Signatures turns my own paintings, real paint strokes, into signature pieces. The store is being built as an interactive 3D boutique you walk through.',
+  features:['Designs from my original paintings, signed','Quote pieces with the signature on the front','Interactive 3D boutique in development','Domain: hscsignatures.com'],
+  connects:[],demo:null,
+  role:'Founder · artist and creative director',built:'Original art; 3D storefront in development'},
+ {id:'mbs',name:'MBS Essentials',tag:'Essentials, boxed and delivered',cat:'brand',status:'Brand · Coming soon',shot:null,type:'linear-gradient(135deg,#1d3a2a,#0b1610 60%,#2d5a3f)',
+  hook:'Build a box of exactly what you need: household restock, a gift, a college care package. Once or monthly.',
+  problem:'Restocking the house or sending a loved one a care package means many stores, many carts and remembering every month.',
+  solution:'MBS Essentials lets people build an essentials box their way and have it delivered once or on a monthly subscription.',
+  features:['Household restock, gift, college and commissary boxes','One-time or monthly subscription','Storefront in development'],
+  connects:[],demo:null,
+  role:'Founder · brand and e-commerce',built:'Storefront in development'}
 ];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const grid=document.getElementById('grid');let f='all';
@@ -365,18 +501,28 @@ function art(p,big){
 }
 function draw(){
   const q=document.getElementById('q').value.trim().toLowerCase();
-  const list=P.filter(p=>(f==='all'||p.cat===f)&&(!q||(p.name+' '+p.desc+' '+p.tag+' '+p.more).toLowerCase().includes(q)));
+  const list=P.filter(p=>(f==='all'||p.cat===f)&&(!q||(p.name+' '+p.hook+' '+p.tag+' '+p.problem+' '+p.solution+' '+p.features.join(' ')).toLowerCase().includes(q)));
   grid.innerHTML=list.map(p=>'<button class="card" type="button" data-id="'+p.id+'" aria-label="'+esc(p.name)+': '+esc(p.status)+'. Open details">'+art(p)+'<div class="body"><div><h3>'+esc(p.name)+'</h3><p>'+esc(p.desc)+'</p></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></button>').join('')||'<p class="empty">No projects match that search.</p>';
 }
 document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{f=b.dataset.f;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',String(c===b)));draw();});
 document.getElementById('q').oninput=draw;
 const dlg=document.getElementById('dlg');
-grid.onclick=e=>{
-  const c=e.target.closest('.card');if(!c)return;const p=P.find(x=>x.id===c.dataset.id);
-  document.getElementById('dlg-body').innerHTML=(p.shot?'<img class="shot" src="assets/'+p.shot+'.webp" alt="'+esc(p.name)+' screenshot">':art(p,true))+'<div class="in"><h3 id="dlg-h" class="gold-text">'+esc(p.name)+'</h3><span class="pill">'+esc(p.status)+'</span><p style="color:var(--cream);margin:0 0 16px">'+esc(p.more)+'</p><dl><dt>My role</dt><dd>'+esc(p.role)+'</dd><dt>Built with</dt><dd>'+esc(p.built)+'</dd></dl>'+(p.link?'<a class="btn solid" href="'+p.link+'" target="_blank" rel="noopener">'+esc(p.linkText)+'</a>':'')+'</div>';
-  dlg.showModal();
-};
-dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('[data-close]'))dlg.close();});
+function openP(id){
+  const p=P.find(x=>x.id===id);if(!p)return;
+  const demo=p.demo?'<a class="btn solid" href="'+p.demo.url+'" target="_blank" rel="noopener">▶ '+esc(p.demo.label)+'</a>':'<span class="demo-note">'+(/design/i.test(p.status)?'Concept in design: no public demo yet.':'Private beta: the screenshot above is the real app. Live demo available on request.')+'</span>';
+  const link=p.link?'<a class="btn" href="'+p.link.url+'" target="_blank" rel="noopener">'+esc(p.link.label)+'</a>':'';
+  const con=(p.connects||[]).map(c=>{const q=P.find(x=>x.id===c);return q?'<button type="button" class="con" data-go="'+q.id+'">'+esc(q.name)+' →</button>':''}).join('');
+  document.getElementById('dlg-body').innerHTML=(p.shot?'<img class="shot" src="assets/'+p.shot+'.webp" alt="'+esc(p.name)+' screenshot">':art(p,true))+
+   '<div class="in"><h3 id="dlg-h" class="gold-text">'+esc(p.name)+'</h3><p class="dtag">'+esc(p.tag)+'</p><span class="pill">'+esc(p.status)+'</span>'+
+   '<h4>The problem</h4><p>'+esc(p.problem)+'</p><h4>What I built</h4><p>'+esc(p.solution)+'</p>'+
+   '<h4>What it does</h4><ul>'+p.features.map(f=>'<li>'+esc(f)+'</li>').join('')+'</ul>'+
+   (con?'<h4>Works with</h4><div class="cons">'+con+'</div>':'')+
+   '<dl><dt>My role</dt><dd>'+esc(p.role)+'</dd><dt>Built with</dt><dd>'+esc(p.built)+'</dd>'+(p.domain?'<dt>Domain</dt><dd>'+esc(p.domain)+'</dd>':'')+'</dl>'+
+   '<div class="cta" style="padding:0">'+demo+link+'</div></div>';
+  if(!dlg.open)dlg.showModal();dlg.scrollTop=0;
+}
+grid.onclick=e=>{const c=e.target.closest('.card');if(c)openP(c.dataset.id);};
+dlg.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){openP(g.dataset.go);return;}if(e.target===dlg||e.target.closest('[data-close]'))dlg.close();});
 const nav=document.getElementById('nav'),mb=document.querySelector('.menu-btn');
 mb.onclick=()=>mb.setAttribute('aria-expanded',String(nav.classList.toggle('open')));
 nav.onclick=e=>{if(e.target.closest('a')){nav.classList.remove('open');mb.setAttribute('aria-expanded','false');}};
